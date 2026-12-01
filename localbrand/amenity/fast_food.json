@@ -12966,6 +12966,13 @@
         "cuisine": "chinese",
         "name": "Panda Express",
         "takeaway": "yes"
+      },
+      "original_logo_url": "https://graph.facebook.com/PandaExpress/picture?type=large",
+      "github_logo_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/pandaexpress-658eea.jpg",
+      "local_logo_path": "localbrand/logo/pandaexpress-658eea.jpg",
+      "logos": {
+        "original": "https://graph.facebook.com/PandaExpress/picture?type=large",
+        "github_local": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/pandaexpress-658eea.jpg"
       }
     },
     {
@@ -15632,6 +15639,13 @@
         "cuisine": "salad",
         "name": "Salad and Go",
         "takeaway": "yes"
+      },
+      "original_logo_url": "https://graph.facebook.com/SaladandGo/picture?type=large",
+      "github_logo_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/saladandgo-4d2ff4.jpg",
+      "local_logo_path": "localbrand/logo/saladandgo-4d2ff4.jpg",
+      "logos": {
+        "original": "https://graph.facebook.com/SaladandGo/picture?type=large",
+        "github_local": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/saladandgo-4d2ff4.jpg"
       }
     },
     {

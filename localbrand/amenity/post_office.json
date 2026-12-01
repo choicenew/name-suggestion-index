@@ -711,6 +711,13 @@
         "amenity": "post_office",
         "brand": "Posten",
         "brand:wikidata": "Q1815701"
+      },
+      "original_logo_url": "https://graph.facebook.com/PostenNO/picture?type=large",
+      "github_logo_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/posten-0526a8.jpg",
+      "local_logo_path": "localbrand/logo/posten-0526a8.jpg",
+      "logos": {
+        "original": "https://graph.facebook.com/PostenNO/picture?type=large",
+        "github_local": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/posten-0526a8.jpg"
       }
     },
     {

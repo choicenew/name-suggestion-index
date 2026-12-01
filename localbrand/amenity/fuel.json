@@ -2707,6 +2707,13 @@
         "brand:wikidata": "Q108462506",
         "fuel:biogas": "yes",
         "name": "Clean Energy"
+      },
+      "original_logo_url": "https://graph.facebook.com/cleanenergyfuels/picture?type=large",
+      "github_logo_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/cleanenergy-c5cf43.jpg",
+      "local_logo_path": "localbrand/logo/cleanenergy-c5cf43.jpg",
+      "logos": {
+        "original": "https://graph.facebook.com/cleanenergyfuels/picture?type=large",
+        "github_local": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/cleanenergy-c5cf43.jpg"
       }
     },
     {

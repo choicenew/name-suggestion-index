@@ -8332,6 +8332,13 @@
         "brand:wikidata": "Q3122954",
         "name": "Gémo",
         "shop": "clothes"
+      },
+      "original_logo_url": "https://graph.facebook.com/gemo.france/picture?type=large",
+      "github_logo_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/gemo-7bebe2.png",
+      "local_logo_path": "localbrand/logo/gemo-7bebe2.png",
+      "logos": {
+        "original": "https://graph.facebook.com/gemo.france/picture?type=large",
+        "github_local": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/gemo-7bebe2.png"
       }
     },
     {
@@ -14108,6 +14115,13 @@
         "name:en": "Momotaro Jeans",
         "name:ja": "桃太郎 ジーンズ",
         "shop": "clothes"
+      },
+      "original_logo_url": "https://graph.facebook.com/momotarojeans/picture?type=large",
+      "github_logo_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/momotarojeans-85f881.jpg",
+      "local_logo_path": "localbrand/logo/momotarojeans-85f881.jpg",
+      "logos": {
+        "original": "https://graph.facebook.com/momotarojeans/picture?type=large",
+        "github_local": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/momotarojeans-85f881.jpg"
       }
     },
     {

@@ -1948,6 +1948,13 @@
         "cuisine": "coffee_shop",
         "name": "Caffè Vergnano 1882",
         "takeaway": "yes"
+      },
+      "original_logo_url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Caff%C3%A8_Vergnano_-_Bar_e_torrefazione_di_Chieri.jpg",
+      "github_logo_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/caffevergnano1882-ac0738.jpg",
+      "local_logo_path": "localbrand/logo/caffevergnano1882-ac0738.jpg",
+      "logos": {
+        "original": "https://upload.wikimedia.org/wikipedia/commons/4/48/Caff%C3%A8_Vergnano_-_Bar_e_torrefazione_di_Chieri.jpg",
+        "github_local": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/caffevergnano1882-ac0738.jpg"
       }
     },
     {

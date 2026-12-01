@@ -1073,6 +1073,13 @@
         "name": "GWM",
         "official_name": "Great Wall Motor",
         "shop": "car"
+      },
+      "original_logo_url": "https://graph.facebook.com/GreatWallMotorGlobal/picture?type=large",
+      "github_logo_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/gwm-13eeb7.jpg",
+      "local_logo_path": "localbrand/logo/gwm-13eeb7.jpg",
+      "logos": {
+        "original": "https://graph.facebook.com/GreatWallMotorGlobal/picture?type=large",
+        "github_local": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/gwm-13eeb7.jpg"
       }
     },
     {

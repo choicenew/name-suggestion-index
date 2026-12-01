@@ -361,6 +361,13 @@
         "brand:wikidata": "Q1136203",
         "name": "Cosmote",
         "shop": "telecommunication"
+      },
+      "original_logo_url": "https://graph.facebook.com/cosmote/picture?type=large",
+      "github_logo_url": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/cosmote-94bf33.jpg",
+      "local_logo_path": "localbrand/logo/cosmote-94bf33.jpg",
+      "logos": {
+        "original": "https://graph.facebook.com/cosmote/picture?type=large",
+        "github_local": "https://raw.githubusercontent.com/choicenew/name-suggestion-index/main/localbrand/logo/cosmote-94bf33.jpg"
       }
     },
     {
